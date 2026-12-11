@@ -28,5 +28,4 @@ Welcome to the ultimate roadmap repository for developers! Whether you're just s
 ## ✅ Contributing
 Want to improve a roadmap or add a new one? Feel free to open a pull request!
 
-## 📜 License
-MIT License
+
